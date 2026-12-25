@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRIA SIGMA</title>
+<style>
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:#080808;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+}
+header {
+  padding:35px 15px;
+  background:linear-gradient(135deg,#111,#333);
+  border-bottom:2px solid gold;
+}
+.logo {
+  font-size:65px;
+  font-weight:900;
+  color:gold;
+  letter-spacing:8px;
+}
+h1 {color:gold}
+main {padding:25px}
+.card {
+  background:#171717;
+  border:1px solid #555;
+  border-radius:15px;
+  padding:22px;
+  margin:18px auto;
+  max-width:400px;
+}
+button {
+  background:gold;
+  color:black;
+  border:0;
+  border-radius:10px;
+  padding:13px 25px;
+  font-size:16px;
+  font-weight:bold;
+}
+p {line-height:1.6;color:#ddd}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">AURA</div>
+  <h1>PRIA SIGMA</h1>
+  <p>DIAM • FOKUS • SUKSES</p>
+</header>
+<main>
+  <div class="card">
+    <h2>SELAMAT DATANG</h2>
+    <p>Jadilah pria yang kuat, mandiri, disiplin dan tidak mudah menyerah.</p>
+    <button onclick="motivasi()">MOTIVASI HARI INI</button>
+    <p id="hasil"></p>
+  </div>
+  <div class="card">
+    <h2>ATURAN SIGMA</h2>
+    <p>1. Fokus pada tujuan.</p>
+    <p>2. Jangan takut gagal.</p>
+    <p>3. Buktikan dengan tindakan.</p>
+    <p>4. Terus berkembang.</p>
+  </div>
+</main>
+<script>
+function motivasi(){
+ const kata=[
+ "Jangan banyak bicara, biarkan hasil yang berbicara.",
+ "Disiplin mengalahkan motivasi.",
+ "Fokus pada tujuanmu.",
+ "Jadilah lebih baik setiap hari."
+ ];
+ document.getElementById("hasil").innerText=
+ kata[Math.floor(Math.random()*kata.length)];
+}
+</script>
+</body>
+</html>
